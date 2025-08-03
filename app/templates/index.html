@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  {% include 'header.html' %}
+
+  <body>
+    <div id="container" style="display: flex; height: 100vh; position: relative;">
+      
+      <!-- Sidebar -->
+      {% include 'sidebar.html' %}
+
+      <!-- Main content -->
+      <div id="main-content" style="flex-grow: 1; padding: 20px; overflow: auto; position: relative;">
+        {% include 'graph_ui.html' %}
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="{{ url_for('static', filename='js/graph.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/sidebar.js') }}"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="{{ url_for('static', filename='js/function_links.js') }}"></script>
+
+    <script>
+      hljs.highlightAll();
+    </script>
+  </body>
+</html>

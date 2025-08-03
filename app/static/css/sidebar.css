@@ -1,0 +1,90 @@
+/* === Sidebar Container === */
+#sidebar {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+
+  background-color: #f4f4f4;
+  border-right: 1px solid #ccc;
+
+  width: 250px;
+  min-width: 150px;
+  max-width: 400px;
+
+  resize: horizontal;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* === Collapsed State === */
+#sidebar.collapsed {
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+  padding: 0;
+  border: none;
+}
+
+/* === Sidebar Content === */
+#sidebar-content {
+  flex-grow: 1;
+  padding: 10px;
+  overflow: auto;
+}
+
+/* === Resizer Handle === */
+#sidebar-resizer {
+  width: 5px;
+  cursor: ew-resize;
+  background-color: #ccc;
+}
+
+#sidebar.collapsed #sidebar-resizer {
+  display: none;
+}
+
+/* === Folder Tree Styles === */
+#folderTree {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+#folderTree li {
+  padding: 2px 0;
+  cursor: default;
+}
+
+#folderTree .folder {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#folderTree .file {
+  padding-left: 1em;
+  color: #333;
+}
+
+/* Nested folder visibility */
+#folderTree .nested {
+  display: none;
+  padding-left: 1em;
+}
+
+#folderTree .active {
+  display: block;
+}
+
+/* Toggle visibility of Cytoscape nodes */
+.hidden {
+  display: none !important;
+}
+
+/* Visually indicate hidden file in sidebar */
+#folderTree .hidden-file {
+  color: #999;
+  text-decoration: line-through;
+}

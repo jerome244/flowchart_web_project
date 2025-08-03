@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+*.log
+
+# Node.js / JS Frontend
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# ZIP uploads / extracted user files
+uploads/
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# VSCode & IDE settings
+.vscode/
+.idea/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+
+# Compiled bytecode
+*.py[cod]
+*.so
+
+# Local testing files
+*.modified.js
+*.swp
+*.bak
+*.tmp
+
+# HTML code previews
+flowchart/app/static/js/graph.modified.js
+flowchart/app/static/js/function_links.modified.js
