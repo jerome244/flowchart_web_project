@@ -137,3 +137,17 @@ You can export the `CodeGraph` to JSON or visualize it in the browser with Merma
 - Web UI for uploading ZIPs
 - JSON API via FastAPI
 - Live graph visualization
+
+## 📸 Screenshots
+
+### 🔍 Graph with Function & Import Links
+![Graph view with links](https://github.com/jerome244/flowchart_web_project/raw/main/screenshots/Screenshot%202025-08-03%20151017.png)
+
+### 🧩 Node Code View with Highlighted Functions
+![Node code preview](https://github.com/jerome244/flowchart_web_project/raw/main/screenshots/Screenshot%202025-08-03%20151036.png)
+
+---
+
+## 👤 Author
+
+- GitHub: [jerome244](https://github.com/jerome244)
